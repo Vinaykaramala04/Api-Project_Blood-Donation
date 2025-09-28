@@ -1,0 +1,9 @@
+wwwroot\images\143 vinay.jpg
+wwwroot\images\IMG20220514132529.jpg
+wwwroot\images\IMG20220514133258.jpg
+wwwroot\images\IMG_20220603_161507.jpg
+wwwroot\images\5b17f755-ed92-4722-8de4-04db28c41984_143333.jpg
+wwwroot\images\9cd3557e-3454-4b9b-83aa-4f38598de49b_143 vinay.jpg
+wwwroot\images\ff2ad5d4-2d56-4095-96f6-0c3d71559daf_143 vinay.jpg
+wwwroot\images\a96c47c8-0eb1-4241-b304-ed06ae2d88b3_sravanthii 2.jpg
+wwwroot\images\44b80e65-d858-46bf-841a-b5b48093b5bf_143 vinay.jpg
